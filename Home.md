@@ -1,11 +1,14 @@
 ## Welcome to the Taller1_PI1_20252 wiki!
+### Juan Simón Ospina Martínez
 
 
 # Home page
 [![Captura-de-pantalla-2025-08-03-121341.png](https://i.postimg.cc/sDKhsb13/Captura-de-pantalla-2025-08-03-121341.png)](https://postimg.cc/CzB14Pj2)
 
+
 # About page
 [![Captura-de-pantalla-2025-08-03-121430.png](https://i.postimg.cc/zX3JHQ0z/Captura-de-pantalla-2025-08-03-121430.png)](https://postimg.cc/fJn46BGp)
+
 
 # List of movies
 [![Captura-de-pantalla-2025-08-03-121515.png](https://i.postimg.cc/hvmRMkwT/Captura-de-pantalla-2025-08-03-121515.png)](https://postimg.cc/rRqHwPqw)
@@ -18,8 +21,12 @@
 
 [![Captura-de-pantalla-2025-08-03-121549.png](https://i.postimg.cc/yY3MHCLZ/Captura-de-pantalla-2025-08-03-121549.png)](https://postimg.cc/bs8CxWcy)
 
+
 # List of movies from **/admin**
 [![Captura-de-pantalla-2025-08-03-121314.png](https://i.postimg.cc/fTM8H46s/Captura-de-pantalla-2025-08-03-121314.png)](https://postimg.cc/vDS7BKY2)
 
-# List of movies that match the search
+
+# Movies that match the search
 [![Captura-de-pantalla-2025-08-03-122029.png](https://i.postimg.cc/wM4RcsC7/Captura-de-pantalla-2025-08-03-122029.png)](https://postimg.cc/QK5MjVx3)
+
+[![Captura-de-pantalla-2025-08-03-125146.png](https://i.postimg.cc/NfrjPVTN/Captura-de-pantalla-2025-08-03-125146.png)](https://postimg.cc/QHhDFff5)
