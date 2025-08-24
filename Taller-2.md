@@ -1,6 +1,8 @@
 ## Welcome to the Taller2_PI1_20252 wiki!
 ### Juan Simón Ospina Martínez
 
+
+
 #10 películas cargadas desde el dataset (movies_initial.csv)
 [![Captura-de-pantalla-2025-08-23-214346.png](https://i.postimg.cc/rwqwhbT5/Captura-de-pantalla-2025-08-23-214346.png)](https://postimg.cc/D8Yh0x8z)
 
