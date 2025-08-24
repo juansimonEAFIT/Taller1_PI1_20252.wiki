@@ -13,4 +13,6 @@
 
 
 # Películas adaptadas al tamaño de la ventana
-[![Captura-de-pantalla-2025-08-23-215346.png](https://i.postimg.cc/PqhYQK37/Captura-de-pantalla-2025-08-23-215346.png)](https://postimg.cc/BjYjq5G5)[![Captura-de-pantalla-2025-08-23-215357.png](https://i.postimg.cc/RFZtjhzQ/Captura-de-pantalla-2025-08-23-215357.png)](https://postimg.cc/Y4TjFp0h)
+[![Captura-de-pantalla-2025-08-23-215346.png](https://i.postimg.cc/PqhYQK37/Captura-de-pantalla-2025-08-23-215346.png)](https://postimg.cc/BjYjq5G5)
+
+[![Captura-de-pantalla-2025-08-23-215357.png](https://i.postimg.cc/RFZtjhzQ/Captura-de-pantalla-2025-08-23-215357.png)](https://postimg.cc/Y4TjFp0h)
