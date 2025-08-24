@@ -16,3 +16,7 @@
 [![Captura-de-pantalla-2025-08-23-215346.png](https://i.postimg.cc/PqhYQK37/Captura-de-pantalla-2025-08-23-215346.png)](https://postimg.cc/BjYjq5G5)
 
 [![Captura-de-pantalla-2025-08-23-215357.png](https://i.postimg.cc/RFZtjhzQ/Captura-de-pantalla-2025-08-23-215357.png)](https://postimg.cc/Y4TjFp0h)
+
+
+# News page
+[![imagen-2025-08-23-215638222.png](https://i.postimg.cc/W3xMgVQG/imagen-2025-08-23-215638222.png)](https://postimg.cc/7GMGrFPh)
