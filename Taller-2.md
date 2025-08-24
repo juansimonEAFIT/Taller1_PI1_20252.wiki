@@ -3,7 +3,7 @@
 
 
 
-#10 películas cargadas desde el dataset (movies_initial.csv)
+# 10 películas cargadas desde el dataset (movies_initial.csv)
 [![Captura-de-pantalla-2025-08-23-214346.png](https://i.postimg.cc/rwqwhbT5/Captura-de-pantalla-2025-08-23-214346.png)](https://postimg.cc/D8Yh0x8z)
 
 [![Captura-de-pantalla-2025-08-23-214356.png](https://i.postimg.cc/dtjqTBC3/Captura-de-pantalla-2025-08-23-214356.png)](https://postimg.cc/Czdy3bmp)
